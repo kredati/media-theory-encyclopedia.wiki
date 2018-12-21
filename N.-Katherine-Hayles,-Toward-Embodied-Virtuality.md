@@ -1,8 +1,8 @@
-# How We Became Posthuman: Chapter 1. Toward Embodied Virtuality 
+# Toward Embodied Virtuality 
+## from _How We Became Posthuman_
+### N. Katherine Hayles
 
-#### N. Katherine Hayles
-
-## 
+#### Anonymous
 
 ## Introduction
 
