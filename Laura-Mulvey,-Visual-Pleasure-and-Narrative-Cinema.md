@@ -1,6 +1,6 @@
-# Laura Mulvey: “Visual Pleasure and Narrative Cinema” (In-Depth Analysis)
+# Visual Pleasure and Narrative Cinema
 
-#### By: Wall E.
+#### Wall E.
 
 ## 
 
