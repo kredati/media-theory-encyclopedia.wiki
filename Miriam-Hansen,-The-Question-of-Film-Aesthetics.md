@@ -1,4 +1,9 @@
-Introduction
+# The Question of Film Aesthetics
+## Miriam Hansen on Theodor Adorno
+
+#### Anonymous
+
+## Introduction
 
 Miraim Hansen, in her examination of Adorno through the lens of finding
 a comprehensive theoretical approach to film aesthetics, attempts to
