@@ -1,4 +1,4 @@
-# Habeas Viscus, Blackness: The Human <span class="underline"> </span>
+# Habeas Viscus, Blackness: The Human
 
 #### K James 
 
