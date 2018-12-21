@@ -1,4 +1,4 @@
-# on Media Pleasure
+# On Pleasure
 
 #### Kris Liu
 
