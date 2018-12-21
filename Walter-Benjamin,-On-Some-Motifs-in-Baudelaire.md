@@ -1,6 +1,7 @@
 # On Some Motifs in Baudelaire
+## Walter Benjamin
 
-#### Walter Benjamin
+#### Anonymous
 
 ## Summary
 
