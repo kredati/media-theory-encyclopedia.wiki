@@ -1,4 +1,4 @@
-# On the term Play
+# On Play
 
 Edward Bredin
 
