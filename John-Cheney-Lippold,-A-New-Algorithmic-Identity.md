@@ -1,4 +1,5 @@
-# A New Algorithmic Identity: Soft Biopolitics and the Modulation of Control**
+# A New Algorithmic Identity
+## Soft Biopolitics and the Modulation of Control
 
 #### Imogen B.
 
