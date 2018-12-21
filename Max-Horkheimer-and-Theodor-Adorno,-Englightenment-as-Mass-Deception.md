@@ -1,4 +1,6 @@
-Living in a Material World: Adorno & Horkheimer’s Culture Industry
+# Living in a Material World: 
+## Adorno & Horkheimer’s Culture Industry
+### "Enlightenment as Mass Deception: The Culture Industry," from _Dialectic of Enlightenment_, by Max Horkheimer and Theodor Adorno
 
 #### Alex Pompilii
 
