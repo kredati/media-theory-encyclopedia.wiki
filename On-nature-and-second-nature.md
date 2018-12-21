@@ -1,4 +1,4 @@
-# Media Theory - Nature and Second Nature 
+# On Nature and Second Nature 
 
 #### Mary H
 

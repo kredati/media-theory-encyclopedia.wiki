@@ -1,6 +1,6 @@
-# On the term Play
+# On Play
 
-Edward Bredin
+#### Edward Bredin
 
 Super Mario 64 (Yes, I am in fact using this media study essay as a
 loosely based reason to talk about video games) was my first video game.
@@ -14,7 +14,7 @@ lesser extent Steven Shaviro, to at least begin to investigate how the
 term has transformed over time and how this affects art and society and
 how the video games are leading this change.
 
-Background
+## Background
 
 As every great wedding toast starts, let us too start with a generic
 dictionary definition of the term play. Merriam-Webster, besides
@@ -32,7 +32,7 @@ experienced. It can also be argued that video games bridge these two
 definitions but before exploring that line of thought let us look at how
 this term is defined in media theory.
 
-Forms of Usage
+## Forms of Usage
 
 As with all media study, film study, and basically every form of art we
 start with Walter Benjamin’s *The Work of Art in the Age of Its
@@ -132,7 +132,7 @@ the films may influence this trend rather than are just a symptom of it.
 At this point though you may be wondering, when will he get to video
 games? Well you are in luck.
 
-Video Games as Seen on Film
+## Video Games as Seen on Film
 
 There is a common goal amongst video game enthusiast to have video games
 be held as art. In many of the same ways as film video games feel as
@@ -209,7 +209,7 @@ of self. The idea of playing a game, or of playing in virtual reality
 can awaken the player to new ideas and break others is an important
 distinction.
 
-Video Games the Post-Tetris World
+## Video Games the Post-Tetris World
 
 I will argue that video games are an important new medium in which we
 can contest the common ideologies and give the player new modes of
@@ -337,7 +337,7 @@ thesis as it does have some flaws and instead encourage a formation of a
 new theory one tailor made for video games to help us better understand
 how video games can change our society.
 
-Final Boss
+## Final Boss
 
 To conclude, the term play is a broad and important term, first, in
 Walter Benjamin’s work *The Work of Art in the Age of Its Technological
@@ -386,7 +386,7 @@ someone who has grown up with video games in my house just as much as
 films, music, or art (maybe not art my family are not art people) it
 seams strange to consider one as a lesser muse.
 
-References
+## References
 
 Benjamin, Walter. *The Work of Art in the Age of its Technological
 Reproducibility*. Random House, 1998.

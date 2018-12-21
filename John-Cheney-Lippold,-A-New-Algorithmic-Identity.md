@@ -1,20 +1,9 @@
-CIN364H1
+# A New Algorithmic Identity
+## Soft Biopolitics and the Modulation of Control
 
-Theories of Media
+#### Imogen B.
 
-Final Essay
-
-Imogen Bristow
-
-1005645036
-
-**  
-**
-
-**A New Algorithmic Identity: Soft Biopolitics and the Modulation of
-Control**
-
-**SUMMARY**
+## SUMMARY
 
 Cheney-Lippold breaks his argument down into four distinct sections. In
 each, he outlines the definitions of significant terms, as adopted from
@@ -22,7 +11,7 @@ various theorists, and uses these as a foundation from which to build
 upon in relaying his perspective regarding the concepts surrounding
 algorithm and identity.
 
-**Code and Categorization**
+## Code and Categorization
 
 He begins by establishing code as a concept visually, drawing on
 Lawrence Lessig’s notion of code as a kind of infrastructure that builds
@@ -61,7 +50,7 @@ both constructing and assimilating the meaning of categories. These are
 the categories that arrange populations of people. Code simply
 translates this meaning into mathematical algorithm.
 
-**Categorization**
+## Categorization
 
 Cheney-Lippold then examines categorization more closely, concentrating
 on the process of defining ‘X’ from the perspective of a consumer
@@ -102,7 +91,7 @@ search results and advertisements a user is presented with are based on
 the algorithm’s assumptions of that user’s categorization, and
 concomitant predictions about their future purchases.
 
-**Soft Biopower and Soft Biopolitics**
+## Soft Biopower and Soft Biopolitics
 
 In this section, Cheney-Lippold begins to explore the Foucauldian
 concepts of biopower and biopolitics. He focuses on biopower in terms of
@@ -134,7 +123,7 @@ other category, to control the information that presumed male users are
 exposed to (174). Thus, in the online space, nothing is random.
 Everything is tailored and controlled.
 
-**Control**
+## Control
 
 The final section considers categories as “mechanisms of regulatory
 control” (175). Conceptually, control is understood as a force of
@@ -175,12 +164,12 @@ of categories is becoming something defined by code, and users exist
 within these modulating definitions. Thus, the new algorithmic identity
 is “free” but “constantly conditioned.”
 
-**INFLUENCES**
+## INFLUENCES
 
 Cheney-Lippold refers to two key figures of reference that shape his
 thinking: Michel Foucault and Gilles Deleuze.
 
-**Michel Foucault: Biopower and Biopolitics**
+### Michel Foucault: Biopower and Biopolitics
 
 Cheney-Lippold turns to French theorist and philosopher, Michel
 Foucault, primarily in his references to the concepts of biopower and
@@ -220,7 +209,7 @@ population, but a more covert relationship, based on the shepherding of
 knowledge, which in turn controls the possibilities and opportunities
 individuals are exposed to.
 
-**Gilles Deleuze: Postscript on the Societies of Control**
+### Gilles Deleuze: Postscript on the Societies of Control
 
 Cheney-Lippold structures his exploration of the architecture of code
 and the environment it has created around Deleuze’s theory of
@@ -268,7 +257,7 @@ mathematically-derived options. These ‘dividuals’ have become the “axiom
 of control” in the algorithmic environment – the arbitrary, objective
 value that shapes the modulations as they occur (Cheney-Lippold 169).
 
-**ANALYSIS**
+## ANALYSIS
 
 The structure of Cheney-Lippold’s essay emphasizes the importance of the
 foundational code at its most basic level. Each section builds upon the
@@ -325,7 +314,7 @@ engines. Code has become ubiquitous and thus, invisible, despite its
 constant alertness to changes in activity which, in turn, modify our
 experiences online.
 
-**INTERPRETATION**
+## INTERPRETATION
 
 Cheney-Lippold’s essay contextualizes his analysis with the real-world
 example of Quantcast, a web analytics firm. The algorithm the company
@@ -414,7 +403,7 @@ occurs, as it draws attention to the categories a user is definitively
 *not* a part of, and so they can be observed from an outside
 perspective.
 
-Works cited
+## Works cited
 
 Butcher, Taina. “The algorithmic imaginary: exploring the ordinary
 affects of Facebook algorithm.” *Information, Communication & Society*

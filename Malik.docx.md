@@ -1,4 +1,6 @@
-# In-depth Analysis and Unpacking of *The American University: A Model of the Debt Society* Chapter by Maurizio Lazzarato
+# The American University: A Model of the Debt Society
+## from _Governing by Debt_
+### Maurizio Lazzarato 
 
 #### Umair Jamal Malik
 

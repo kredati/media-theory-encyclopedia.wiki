@@ -1,8 +1,6 @@
 # Companion Species Manifesto
 
-#### Donna Haraway
-
-#### (From Haiqi Cao)
+#### Haiqi Cao
 
 ## Introduction 
 
