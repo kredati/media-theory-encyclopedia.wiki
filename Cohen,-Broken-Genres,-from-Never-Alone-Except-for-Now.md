@@ -1,4 +1,4 @@
-# Never alone except for now: Broken Genres 
+# Broken Genres 
 
 #### Darius B.
 
