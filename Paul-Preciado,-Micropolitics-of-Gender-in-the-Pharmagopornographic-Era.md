@@ -1,4 +1,6 @@
-# A Call to Action in “Micropolitics of Gender in The Pharmacopornographic Era: Experimentation, Voluntary Intoxication, Mutation” the Penultimate Chapter in *Testo Junkie* by Paul B. Preciado
+# Micropolitics of Gender in The Pharmacopornographic Era
+## Experimentation, Voluntary Intoxication, Mutation 
+### In *Testo Junkie*, by Paul B. Preciado
 
 #### Patrick J. Horan
 
