@@ -1,6 +1,7 @@
-# Society of the Spectacle - Chapter 8: Negation and Consumption within Culture 
+# Negation and Consumption within Culture 
+## From The Society of the Spectacle, ch. 8, by Guy Debord
 
-#### Guy Debord
+#### Anonymous
 
 ## Introduction
 
