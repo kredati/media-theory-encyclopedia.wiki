@@ -1,6 +1,6 @@
-# The American University: A Model of the Debt Society
-## from _Governing by Debt_
-### Maurizio Lazzarato 
+# The American University
+## A Model of the Debt Society
+### from _Governing by Debt_, by Maurizio Lazzarato 
 
 #### Umair Jamal Malik
 
@@ -263,7 +263,7 @@ idea.
 
 ## Application of the Theory
 
-## Debt is relevant to every student that graduates after post secondary education. We, University of Toronto students, are studying with the mindset that we cannot afford the education we are receiving, and we know for a fact that a large portion of our lives will be spent in paying off the debt accumulated due to the four years of post secondary education.
+Debt is relevant to every student that graduates after post secondary education. We, University of Toronto students, are studying with the mindset that we cannot afford the education we are receiving, and we know for a fact that a large portion of our lives will be spent in paying off the debt accumulated due to the four years of post secondary education.
 
 Racial Capitalism as discussed by Aria Dean concerns with the black
 community being targeted to extract the maximum value of their work.
@@ -315,8 +315,7 @@ my present with the future. I have been trapped by the lending
 institutes that have exerted control since the day I started studying at
 the university.
 
-Although the University of Toronto is a public institution, it has been
-reported by the university newspaper, The Varsity, that in 2013,
+Although the University of Toronto is a public institution, it has been reported by the university newspaper, The Varsity, that in 2013,
 students were paying 53 percent of the costs associated with the
 operating costs (44 percent through tuition fees and 9 percent by
 ancillary fees) and only 34 percent was covered by the Ontario
