@@ -1,4 +1,4 @@
-# In-depth Analysis and Unpacking of *The American University: A Model of the Debt Society* Chapter by Maurizio Lazzarato 
+# In-depth Analysis and Unpacking of *The American University: A Model of the Debt Society* Chapter by Maurizio Lazzarato
 
 #### Umair Jamal Malik
 
@@ -213,7 +213,7 @@ number of high school graduates accepting their invites to Canadian
 Universities is a matter of serious discussion on the increasing student
 debts.
 
-![https://lh5.googleusercontent.com/TnDbxgq7aJ\_O5lXYhiAya8hjbaWrrY0Y3IRr\_WFhEmoM3hpnp3TNuPPSKQrB-sgH2SW7IUV--aFAzTJIg7aMol7e4b\_wJf0fS8TT44vjhubiZTW2LEXgLTDryzzXeLeD60CRwo\_-](media/image1.png)
+![A terrifying graph](Picture1.png)
 
 Moreover, another reason for Lazzarato’s writing could have been the
 published graph on the ‘Student Loans’ in 2014, which is also the year
@@ -261,7 +261,7 @@ idea.
 
 ## Application of the Theory
 
-## Debt is relevant to every student that graduates after post secondary education. We, University of Toronto students, are studying with the mindset that we cannot afford the education we are receiving, and we know for a fact that a large portion of our lives will be spent in paying off the debt accumulated due to the four years of post secondary education. 
+## Debt is relevant to every student that graduates after post secondary education. We, University of Toronto students, are studying with the mindset that we cannot afford the education we are receiving, and we know for a fact that a large portion of our lives will be spent in paying off the debt accumulated due to the four years of post secondary education.
 
 Racial Capitalism as discussed by Aria Dean concerns with the black
 community being targeted to extract the maximum value of their work.
