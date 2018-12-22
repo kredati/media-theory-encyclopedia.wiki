@@ -1,4 +1,6 @@
 # Broken Genres 
+## from _Never Alone Except for Now_
+### Kris Cohen
 
 #### Darius B.
 
